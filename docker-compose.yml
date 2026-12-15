@@ -1,6 +1,6 @@
 services:
   auth:
-    build: ./auth
+    build: ./auth-service
     image: vimaru-auth:latest
     container_name: vimaru-auth
     ports:
